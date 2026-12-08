@@ -1,0 +1,22 @@
+# Dados baixados e cacheados automaticamente
+/data/
+
+# Python / Ambientes virtuais
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# Testes e notebooks temporários
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Sistema operacional / IDEs
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
